@@ -42,7 +42,7 @@ def ejecucion():
             subcategoria = row[header.index("商品附加信息")].strip()
             producto = row[header.index("物价牌打印商品名称")].strip()
             bulto = row[header.index("规格")]
-            precio_bulto = row[header.index("原售价")]
+            precio_bulto = row[header.index("零售价")]
             
             if not producto:
                 continue
